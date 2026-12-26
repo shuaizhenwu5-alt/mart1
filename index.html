@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>灵犀测试 LINGXI · 五款趣味性格与能量测试</title>
+<meta name="description" content="灵犀测试：五款不吃柠檬、不绕弯子的高颜值趣味测试。12 道直觉题，一次解锁完整解读与专属海报。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%236a55e6'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#211b3a;--muted:#6f6788;--line:rgba(93,73,145,.12);
+    --brand:#6a55e6;--brand2:#c37cf0;--gold:#b78440;
+    --bg:#f7f4ff;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+    background:
+      radial-gradient(1100px 640px at 8% -6%,#eadfff 0,transparent 62%),
+      radial-gradient(950px 640px at 94% 4%,#ffe1df 0,transparent 58%),
+      radial-gradient(800px 500px at 50% 100%,#fff0d8 0,transparent 60%),
+      var(--bg);
+    min-height:100vh;line-height:1.7;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1060px,calc(100% - 36px));margin:0 auto}
+  /* header */
+  header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:24px 0 8px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px}
+  .logo{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;color:#fff;font-size:20px;
+    background:linear-gradient(135deg,#6a55e6,#c37cf0);box-shadow:0 10px 24px rgba(106,85,230,.28)}
+  .brand b{font-size:18px}
+  .brand small{font-size:11px;letter-spacing:2.4px;color:var(--muted);font-weight:600;margin-left:2px}
+  .pill{font-size:13px;font-weight:700;color:#5a3fc8;background:rgba(255,255,255,.78);border:1px solid rgba(106,85,230,.16);
+    padding:7px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(8px)}
+  /* hero */
+  .hero{text-align:center;padding:46px 0 34px}
+  .eyebrow{font-size:12px;letter-spacing:3.5px;color:#8473b8;font-weight:700;margin:0 0 16px}
+  h1{
+    font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;
+    font-weight:900;margin:0;font-size:clamp(40px,6vw,66px);line-height:1.18;letter-spacing:1px;
+  }
+  h1 .grad{background:linear-gradient(100deg,#6a55e6 5%,#b45fd4 48%,#ef8f8a 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{max-width:620px;margin:20px auto 0;color:var(--muted);font-size:16px}
+  .chips{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .chip{font-size:13px;font-weight:600;color:#46376c;background:rgba(255,255,255,.8);border:1px solid var(--line);
+    border-radius:999px;padding:8px 15px;box-shadow:0 6px 16px rgba(74,55,138,.05)}
+  /* section title */
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin:14px 2px 18px}
+  .sec-head h2{font-family:"Songti SC","STSong","SimSun",serif;font-size:25px;margin:0;font-weight:900}
+  .sec-head span{font-size:12px;letter-spacing:2px;color:#9a92b4}
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .card{
+    display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:#fff;
+    border:1px solid rgba(255,255,255,.9);box-shadow:0 22px 50px rgba(59,43,112,.10);
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 28px 60px rgba(59,43,112,.16)}
+  .card:focus-visible{outline:3px solid #6a55e6;outline-offset:3px}
+  .featured{grid-column:1/-1;display:grid;grid-template-columns:1.06fr .94fr}
+  .cover{position:relative;padding:26px 26px 30px;color:#fff;overflow:hidden;min-height:196px;
+    background:linear-gradient(135deg,var(--c1),var(--c2));display:flex;flex-direction:column;justify-content:space-between}
+  .cover::before,.cover::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+  .cover::before{width:270px;height:270px;right:-80px;top:-110px;background:rgba(255,255,255,.16)}
+  .cover::after{width:210px;height:210px;left:-100px;bottom:-130px;background:rgba(255,255,255,.1)}
+  .cover>*{position:relative;z-index:1}
+  .topline{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.4px}
+  .topline .no{border:1px solid rgba(255,255,255,.45);padding:3px 11px;border-radius:999px;font-weight:700;letter-spacing:1.2px}
+  .ico{width:60px;height:60px;border-radius:19px;display:grid;place-items:center;font-size:30px;background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.28);margin:18px 0 16px;backdrop-filter:blur(4px)}
+  .cover h3{font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;font-weight:900;margin:0;font-size:clamp(27px,3.2vw,40px);line-height:1.32;letter-spacing:.5px;text-shadow:0 2px 12px rgba(30,10,60,.12)}
+  .cover p{margin:10px 0 0;font-size:14px;line-height:1.7;color:rgba(255,255,255,.92);max-width:430px}
+  .featured .cover{min-height:360px;padding:32px 34px 36px}
+  .featured .ico{width:76px;height:76px;border-radius:23px;font-size:38px;margin:24px 0 22px}
+  .featured .cover h3{font-size:clamp(36px,4.4vw,54px)}
+  .body{flex:1;display:flex;flex-direction:column;padding:22px 24px 24px;background:linear-gradient(180deg,#fff,#fdfbff)}
+  .featured .body{padding:34px 32px 34px;justify-content:center}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .tag{font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;color:var(--tc,#6a55e6);background:var(--tb,#f1ecff)}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:1.5px;color:#9a92b4;margin:0 0 8px}
+  .body h4{margin:0 0 8px;font-size:19px;line-height:1.45;font-weight:800}
+  .featured .body h4{font-size:25px}
+  .desc{margin:0 0 18px;color:var(--muted);font-size:14px;flex:1}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .meta span{font-size:12px;font-weight:600;color:#5d5480;background:#f6f4fb;border:1px solid var(--line);padding:5px 11px;border-radius:8px}
+  .buy{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:15px;border-top:1px dashed var(--line)}
+  .price{display:flex;align-items:baseline;gap:4px;color:#2a2148}
+  .price small{font-size:12px;color:#8a829e;font-weight:600}
+  .price b{font-size:30px;line-height:1;font-weight:900;font-family:"Georgia","Times New Roman",serif}
+  .price b i{font-style:normal;font-size:16px;margin-right:1px;font-family:inherit}
+  .cta{display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:14px;color:#fff;padding:12px 19px;border-radius:14px;white-space:nowrap;
+    background:linear-gradient(110deg,var(--c1),var(--c2));box-shadow:0 10px 22px rgba(70,40,130,.18)}
+  .featured .cta{padding:14px 24px;font-size:15px}
+  /* how */
+  .how{margin-top:46px;padding:28px 26px;border-radius:26px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 40px rgba(59,43,112,.06)}
+  .how h2{font-family:"Songti SC","STSong","SimSun",serif;margin:0 0 6px;font-size:22px;font-weight:900}
+  .how>p{margin:0 0 18px;color:var(--muted);font-size:14px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .step{padding:16px 14px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+  .step em{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;font-style:normal;font-weight:800;font-size:13px;color:#fff;
+    background:linear-gradient(135deg,#6a55e6,#b762df);margin-bottom:9px}
+  .step b{display:block;font-size:14px;margin-bottom:4px}
+  .step span{display:block;font-size:12.5px;color:var(--muted);line-height:1.65}
+  footer{text-align:center;padding:32px 12px 40px;color:#8f87a8;font-size:12.5px;line-height:1.9}
+  footer .divider{width:44px;height:2px;border-radius:2px;background:linear-gradient(90deg,#6a55e6,#c8849a);margin:0 auto 16px;opacity:.6}
+  @media (max-width:760px){
+    .wrap{width:min(100% - 28px,560px)}
+    header{padding-top:18px}
+    .brand b{font-size:16px}
+    .pill{font-size:12px;padding:6px 11px}
+    .hero{padding:34px 0 26px}
+    .lead{font-size:14.5px}
+    .grid{grid-template-columns:1fr;gap:18px}
+    .featured{grid-column:auto;display:flex}
+    .featured .cover{min-height:300px;padding:26px 24px 30px}
+    .featured .ico{width:64px;height:64px;font-size:32px;border-radius:20px;margin:20px 0 18px}
+    .featured .cover h3{font-size:37px}
+    .featured .body{padding:22px 24px 24px}
+    .featured .body h4{font-size:20px}
+    .cover{min-height:176px;padding:22px 22px 26px}
+    .cover h3{font-size:29px}
+    .cover .ico{width:52px;height:52px;font-size:26px;border-radius:16px;margin:15px 0 14px}
+    .body{padding:20px 20px 22px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .how{margin-top:32px;padding:22px 18px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html" aria-label="灵犀测试首页">
+      <span class="logo" aria-hidden="true">✦</span>
+      <b>灵犀测试</b><small>LINGXI</small>
+    </a>
+    <span class="pill">¥0.99 / 题 · 一次解锁</span>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">LINGXI · 灵犀测试</p>
+    <h1>测一测，<br><span class="grad">藏起来的另一个你</span></h1>
+    <p class="lead">不吃柠檬、不绕弯子的高颜值趣味测试。<br>花几分钟，遇见那个连你自己都没细看的自己。</p>
+    <div class="chips">
+      <span class="chip">✦ 五款主题</span>
+      <span class="chip">◷ 12 道直觉题</span>
+      <span class="chip">▣ 完整解读 + 专属海报</span>
+      <span class="chip">¥ 0.99 / 题</span>
+    </div>
+  </section>
+
+  <div class="sec-head">
+    <h2>选一个，开始测</h2>
+    <span>01 — 05</span>
+  </div>
+
+  <main class="grid">
+    <a class="card featured" href="history-figures.html" style="--c1:#7f2f3d;--c2:#c9765a;--tc:#8b4145;--tb:#f8ebe3">
+      <div class="cover">
+        <div class="topline"><span>今日一题 · 历史原型</span><span class="no">NO. 05</span></div>
+        <span class="ico" aria-hidden="true">🍵</span>
+        <h3>你的历史人物<br>原型是谁？</h3>
+        <p>12 道直觉题，看看你骨子里住着哪位古人的性情。</p>
+      </div>
+      <div class="body">
+        <div class="tags"><span class="tag">历史人物</span><span class="tag">性格原型</span><span class="tag">国风海报</span></div>
+        <p class="kicker">本期主推 · 8 种古人原型</p>
+        <h4>苏东坡、李清照、王阳明……<br>你会更像哪一位？</h4>
+        <p class="desc">从日常选择里，看见你的处世底色、隐藏天赋与成长课题。答完即可查看完整解读，生成专属国风结果海报。</p>
+        <div class="meta"><span>12 道题</span><span>约 2 分钟</span><span>8 种结果</span><span>完整解读 + 海报</span></div>
+        <div class="buy">
+          <span class="price"><small>体验价</small><b><i>¥</i>0.99</b><small>/ 题</small></span>
+          <span class="cta">开始测试 <span aria-hidden="true">→</span></span>
+        </div>
+      </div>
+    </a>
+
+    <a class="card" href="soul-color.html" style="--c1:#6a55e6;--c2:#b56ce8;--tc:#5d49cf;--tb:#efeaff">
+      <div class="cover">
+        <div class="topline"><span>今日一题 · 灵魂底色</span><span class="no">NO. 01</span></div>
+        <span class="ico" aria-hidden="true">🔮</span>
+        <h3>你的灵魂是什么底色？</h3>
+        <p>12 道直觉题，看见你灵魂里最真实的颜色。</p>
+      </div>
+      <div class="body">
+        <div class="tags"><span class="tag">性格底色</span><span class="tag">内在自我</span><span class="tag">高颜值海报</span></div>
+        <p class="desc">8 种人格底色，测出你的主底色与副底色，以及藏在其中的天赋与盲区。</p>
+        <div class="meta"><span>12 道题</span><span>约 2 分钟</span><span>8 种底色</span></div>
+        <div class="buy">
+          <span class="price"><b><i>¥</i>0.99</b><small>/ 题</small></span>
+          <span class="cta">开始测试 →</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="card" href="love-fear.html" style="--c1:#d75073;--c2:#e99172;--tc:#c24a64;--tb:#ffecee">
+      <div class="cover">
+        <div class="topline"><span>今日一题 · 恋爱依恋</span><span class="no">NO. 02</span></div>
+        <span class="ico" aria-hidden="true">💞</span>
+        <h3>为什么你越喜欢<br>越害怕？</h3>
+        <p>12 道题，看懂你在亲密关系里的依恋模式。</p>
+      </div>
+      <div class="body">
+        <div class="tags"><span class="tag">恋爱心理</span><span class="tag">依恋类型</span><span class="tag">评论区都在测</span></div>
+        <p class="desc">从焦虑与回避两个维度，看看你在亲密关系里真正需要的安全感。</p>
+        <div class="meta"><span>12 道题</span><span>约 2 分钟</span><span>4 种依恋类型</span></div>
+        <div class="buy">
+          <span class="price"><b><i>¥</i>0.99</b><small>/ 题</small></span>
+          <span class="cta">开始测试 →</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="card" href="fortune.html" style="--c1:#8d4bc9;--c2:#e17b93;--tc:#8b4ab6;--tb:#f6ebff">
+      <div class="cover">
+        <div class="topline"><span>今日一题 · 命里福气</span><span class="no">NO. 03</span></div>
+        <span class="ico" aria-hidden="true">🌸</span>
+        <h3>你命里最旺的福气<br>是什么？</h3>
+        <p>12 道直觉题，看看老天爷悄悄给你留了哪一份福气。</p>
+      </div>
+      <div class="body">
+        <div class="tags"><span class="tag">玄学趣味</span><span class="tag">福气测试</span><span class="tag">好运海报</span></div>
+        <p class="desc">财禄福、贵人福、清欢福……看看你最旺的那份福气藏在哪里，又如何把它接住。</p>
+        <div class="meta"><span>12 道题</span><span>约 2 分钟</span><span>6 种福气</span></div>
+        <div class="buy">
+          <span class="price"><b><i>¥</i>0.99</b><small>/ 题</small></span>
+          <span class="cta">开始测试 →</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="card" href="attraction.html" style="--c1:#c84286;--c2:#8f6be0;--tc:#a847a3;--tb:#fbeaf7">
+      <div class="cover">
+        <div class="topline"><span>今日一题 · 吸引力密码</span><span class="no">NO. 04</span></div>
+        <span class="ico" aria-hidden="true">✨</span>
+        <h3>你身上最致命的<br>吸引力是什么？</h3>
+        <p>12 道直觉题，测出你让人念念不忘的那股劲。</p>
+      </div>
+      <div class="body">
+        <div class="tags"><span class="tag">性格魅力</span><span class="tag">氛围感测试</span><span class="tag">高颜值海报</span></div>
+        <p class="desc">有人靠氛围，有人靠反差。测出你独特的主打吸引力，以及如何把它用在对的地方。</p>
+        <div class="meta"><span>12 道题</span><span>约 2 分钟</span><span>6 种吸引力</span></div>
+        <div class="buy">
+          <span class="price"><b><i>¥</i>0.99</b><small>/ 题</small></span>
+          <span class="cta">开始测试 →</span>
+        </div>
+      </div>
+    </a>
+  </main>
+
+  <section class="how" aria-label="怎么玩">
+    <h2>怎么玩</h2>
+    <p>一次购买，一份专属解读。跟着下面 4 步就好。</p>
+    <div class="steps">
+      <div class="step"><em>1</em><b>阅读须知并购买</b><span>进入想测的题目，按提示完成并获取本题卡密。</span></div>
+      <div class="step"><em>2</em><b>输入卡密开始</b><span>回到对应题目的页面，输入卡密解锁答题。</span></div>
+      <div class="step"><em>3</em><b>凭直觉作答</b><span>12 道题不用想太久，第一反应往往更接近真实的你。</span></div>
+      <div class="step"><em>4</em><b>查看解读与海报</b><span>答完直接查看完整解读，并可生成、保存专属结果海报。</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="divider"></div>
+    灵犀测试 · 趣味性格与能量主题内容<br>
+    测试结果仅供娱乐与自我探索参考，不构成命理、医疗、投资或人生决策建议，亦不替代专业心理评估或咨询。<br>
+    © 2026 LINGXI 灵犀测试
+  </footer>
+</div>
+</body>
+</html>
